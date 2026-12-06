@@ -26,4 +26,4 @@
 Get the latest stable version, binaries, and updates directly from our release page:
 
 👉 **[Download from Releases](../../releases)**
-                                   
+                                    
